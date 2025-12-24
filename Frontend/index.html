@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1><i class="fas fa-tasks"></i> My Tasks</h1>
+      <button id="theme-toggle" title="Toggle Dark Mode">
+        <i class="fas fa-moon"></i>
+      </button>
+    </header>
+
+    <div class="controls">
+      <input type="text" id="search" placeholder="Search tasks...">
+      
+      <select id="category-filter">
+        <option value="">All Categories</option>
+        <option value="work">Work</option>
+        <option value="personal">Personal</option>
+        <option value="shopping">Shopping</option>
+        <option value="health">Health</option>
+      </select>
+
+      <select id="sort">
+        <option value="createdAt_desc">Newest First</option>
+        <option value="createdAt_asc">Oldest First</option>
+        <option value="title_asc">Title A-Z</option>
+        <option value="title_desc">Title Z-A</option>
+        <option value="dueDate_asc">Due Date Soon</option>
+        <option value="dueDate_desc">Due Date Later</option>
+      </select>
+    </div>
+
+    <button id="add-task-btn">
+      <i class="fas fa-plus"></i> Add Task
+    </button>
+
+    <div id="task-form" class="hidden">
+      <h3 id="form-title">Add New Task</h3>
+      <form id="todo-form">
+        <input type="hidden" id="task-id">
+        <label>Title *</label>
+        <input type="text" id="task-title" required>
+        <label>Description</label>
+        <textarea id="task-desc" rows="3"></textarea>
+        <label>Category</label>
+        <select id="task-category">
+          <option value="personal">Personal</option>
+          <option value="work">Work</option>
+          <option value="shopping">Shopping</option>
+          <option value="health">Health</option>
+        </select>
+        <label>Due Date</label>
+        <input type="date" id="task-date">
+        <button type="submit"><i class="fas fa-save"></i> Save</button>
+        <button type="button" id="cancel-btn"><i class="fas fa-times"></i> Cancel</button>
+      </form>
+    </div>
+
+    <div id="tasks">
+      <div id="loading"><i class="fas fa-spinner fa-spin"></i> Loading tasks...</div>
+      <div id="no-tasks" class="hidden">
+        <i class="fas fa-clipboard-list"></i>
+        <p>No tasks yet! Add one above.</p>
+      </div>
+      <div id="tasks-list"></div>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>

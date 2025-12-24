@@ -1,0 +1,22 @@
+{
+  "todos": [
+    {
+      "id": "d039",
+      "title": "web lab",
+      "description": "prepare to do list\n",
+      "category": "personal",
+      "dueDate": "2025-12-26",
+      "completed": false,
+      "createdAt": "2025-12-22T16:42:27.236Z"
+    },
+    {
+      "id": "678b",
+      "title": "HCI",
+      "description": "lecture class",
+      "category": "work",
+      "dueDate": "2026-01-01",
+      "completed": false,
+      "createdAt": "2025-12-22T17:13:22.282Z"
+    }
+  ]
+}
